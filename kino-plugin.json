@@ -1,0 +1,20 @@
+{
+  "id": "vault-demo",
+  "name": "Vault demo",
+  "version": "1.0.0",
+  "apiVersion": 28,
+  "entry": "plugin.js",
+  "icon": "icon.png",
+  "description": "El ejemplo más chico de kino.vault.get(): lee el secreto propio del plugin desde la bóveda de Kino y saluda a la persona con kino.identity.",
+  "descriptionEn": "The smallest kino.vault.get() example: read the plugin's own sealed secret from the Kino vault, and greet the person with kino.identity.",
+  "author": "kinotvapp",
+  "homepage": "https://github.com/kinotvapp/kino-plugin-vault-demo",
+  "discoverable": false,
+  "capabilities": ["screen", "identity", "vault"],
+  "hosts": ["httpbin.org"],
+  "screen": {
+    "label": "Vault demo",
+    "labelEn": "Vault demo",
+    "icon": "lock"
+  }
+}
