@@ -42,7 +42,7 @@ All of it is in [`plugin.js`](plugin.js), heavily commented.
 
 ## Try it
 
-In Kino **0.9.90 or later**: Ajustes › Plugins › add `<you>/kino-plugin-vault-demo`, open it from the menu.
+In Kino **0.9.90 or later**: Plugins › Agregar plugins › +, add `<you>/kino-plugin-vault-demo`, open it from the Plugins button.
 
 See the [vault guide](https://kinotvapp.github.io/kino-plugins/en/vault/) and the full
 [plugin contract](https://kinotvapp.github.io/kino-plugins/en/contract/). `contract.json` and
